@@ -1,3 +1,5 @@
+
+
 """
 A simple calculator library for basic arithmetic operations.
 
@@ -26,3 +28,6 @@ def power(a,b):
     """Power a^b"""
     return a**b
 
+def power(a,b):
+    """Power a^b"""
+    return a**b
